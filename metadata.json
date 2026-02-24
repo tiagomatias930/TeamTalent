@@ -1,0 +1,5 @@
+{
+  "name": "Candidate Management System",
+  "description": "A full-stack application for managing job candidates, featuring a listing page and a registration form.",
+  "requestFramePermissions": []
+}
