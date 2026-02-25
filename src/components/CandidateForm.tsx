@@ -83,7 +83,7 @@ export default function CandidateForm() {
               <input
                 type="tel"
                 className="w-full px-4 py-3 rounded-2xl bg-[#f9f9f9] border border-black/5 focus:outline-none focus:ring-2 focus:ring-black/5 transition-all"
-                placeholder="+1 (555) 000-0000"
+                placeholder="+244 (923) 000-0000"
                 value={formData.phone}
                 onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
               />

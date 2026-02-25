@@ -27,10 +27,10 @@ db.exec(`
 const count = db.prepare("SELECT COUNT(*) as count FROM candidates").get() as { count: number };
 if (count.count === 0) {
   const seed = [
-    ['Alice Johnson', 'alice@example.com', '555-0101', 'Senior Frontend Engineer', 6],
-    ['Bob Smith', 'bob@example.com', '555-0102', 'Product Manager', 4],
-    ['Charlie Brown', 'charlie@example.com', '555-0103', 'UX Designer', 3],
-    ['Diana Prince', 'diana@example.com', '555-0104', 'Backend Developer', 8],
+    ['Alice Johnson', 'alice@example.com', '934-0101', 'Senior Frontend Engineer', 6],
+    ['Tiago Matias', 'tiago@example.com', '223-0102', 'Product Manager', 4],
+    ['Charlie Brown', 'charlie@example.com', '955-0103', 'UX Designer', 3],
+    ['Diana Prince', 'diana@example.com', '925-0104', 'Backend Developer', 8],
   ];
   const insert = db.prepare("INSERT INTO candidates (name, email, phone, position, experience) VALUES (?, ?, ?, ?, ?)");
   seed.forEach(row => insert.run(...row));
