@@ -70,10 +70,7 @@ Sistema full-stack para gestão de candidatos a vagas de emprego, com dashboard 
 # 1. Instalar dependências
 npm install
 
-# 2. (Opcional) Configurar a chave da API Gemini no ficheiro .env.local
-GEMINI_API_KEY=your_key_here
-
-# 3. Iniciar o servidor de desenvolvimento
+# 2. Iniciar o servidor de desenvolvimento
 npm run dev
 ```
 
